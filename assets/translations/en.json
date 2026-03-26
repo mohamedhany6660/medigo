@@ -1,0 +1,20 @@
+{
+  "home": "Home",
+  "appointments": "Appointments",
+  "favorites": "Favorites",
+  "profile": "Profile",
+  "search_doctor": "Search doctor, clinic ...",
+  "doctors": "Doctors",
+  "specialties": "Specialties",
+  "top_doctors": "Top Doctors",
+  "see_all": "See All",
+  "language": "Language",
+  "english": "English",
+  "arabic": "عربي",
+  "change_language": "Change Language",
+  "settings": "Settings",
+  "logout": "Logout",
+  "book_appointment": "Book Appointment",
+  "reviews": "Reviews",
+  "price": "Price"
+}

@@ -1,0 +1,20 @@
+{
+  "home": "الرئيسية",
+  "appointments": "المواعيد",
+  "favorites": "المفضلة",
+  "profile": "الملف الشخصي",
+  "search_doctor": "ابحث عن دكتور، عيادة...",
+  "doctors": "الأطباء",
+  "specialties": "التخصصات",
+  "top_doctors": "أفضل الأطباء",
+  "see_all": "عرض الكل",
+  "language": "اللغة",
+  "english": "English",
+  "arabic": "عربي",
+  "change_language": "تغيير اللغة",
+  "settings": "الإعدادات",
+  "logout": "تسجيل الخروج",
+  "book_appointment": "احجز موعد",
+  "reviews": "تقييمات",
+  "price": "السعر"
+}
